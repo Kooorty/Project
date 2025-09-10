@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <script>
+    // Update copyright year automatically
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <meta name="description" content="Professional portfolio showcasing web development projects">
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header">
+        <h1 class="header__title">Your Name</h1>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="main">
+        <section id="about" class="about section">
+            <h2 class="about__title section__title">About Me</h2>
+            <div class="about__content">
+                <img src="c:\Users\fkurt\Downloads\Facebook_files\481912567_122166000248299932_7475199457892903558_n.jpg" alt="Your Name, a web developer" class="about__image">
+                <div class="about__text">
+                    <p>Hello! I'm <strong>Kurt</strong>, an aspiring web developer. I care about clean code, accessibility, and performance. This page demonstrates HTML + CSS best practices.</p>
+                    <p>I'm passionate about creating user-friendly websites that work for everyone.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <h2 class="projects__title section__title">Projects</h2>
+            <div class="projects__grid">
+                <article class="project-card">
+                    <h3 class="project-card__title">Project One</h3>
+                    <p class="project-card__description">Short description of what it does and what you learned.</p>
+                    <a href="#" class="project-card__link">View Project</a>
+                </article>
+                
+                <article class="project-card">
+                    <h3 class="project-card__title">Project Two</h3>
+                    <p class="project-card__description">Short description of what it does and what you learned.</p>
+                    <a href="#" class="project-card__link">View Project</a>
+                </article>
+                
+                <article class="project-card">
+                    <h3 class="project-card__title">Project Three</h3>
+                    <p class="project-card__description">Short description of what it does and what you learned.</p>
+                    <a href="#" class="project-card__link">View Project</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <p class="footer__text">&copy; <span id="current-year">2025</span> - <a href="mailto:you@example.com" class="footer__link">you@example.com</a></p>
+    </footer>
+</body>
+</html>
